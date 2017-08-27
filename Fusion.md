@@ -12,3 +12,14 @@ Ubuntu
 
 [https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/	](https://mirrors.tuna.tsinghua.edu.cn/ubuntu-cdimage/	)
 [https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/	](https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/	)
+
+***
+VirtualBox
+
+[https://mirrors.tuna.tsinghua.edu.cn/virtualbox/	](https://mirrors.tuna.tsinghua.edu.cn/virtualbox/	)
+
+***
+TeamViewer
+
+[https://download.teamviewer.com/download/TeamViewer.dmg	](https://download.teamviewer.com/download/TeamViewer.dmg	)
+[https://download.teamviewer.com/download/TeamViewer_Setup.exe	](https://download.teamviewer.com/download/TeamViewer_Setup.exe	)
