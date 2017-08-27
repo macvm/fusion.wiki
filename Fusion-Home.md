@@ -1,5 +1,5 @@
 
-### **# skype:  mac.vm@dr.com**
+### **skype:  mac.vm@dr.com**
 
 
 ***
