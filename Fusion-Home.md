@@ -1,6 +1,5 @@
 
-### **skype:  mac.vm@dr.com**
-
+![](https://raw.githubusercontent.com/fusionvm/FusionVM/QR/FusionQR.jpeg)
 
 ***
 [VMware Fusion](https://github.com/fusionvm/fusion/wiki/Fusion)
