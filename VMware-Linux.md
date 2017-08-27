@@ -14,4 +14,3 @@
 ![](https://raw.githubusercontent.com/fusionvm/FusionVM/VMware-Linux/026.png)
 ![](https://raw.githubusercontent.com/fusionvm/FusionVM/VMware-Linux/027.png)
 ![](https://raw.githubusercontent.com/fusionvm/FusionVM/VMware-Linux/028.png)
-![](https://raw.githubusercontent.com/fusionvm/FusionVM/VMware-Linux/029.png)
